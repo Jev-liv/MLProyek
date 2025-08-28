@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".Home">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/title_anatomiJamur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:text="ANATOMI JAMUR"
+            android:textColor="@color/Darkolive"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/image_anatomy"
+            android:layout_width="match_parent"
+            android:layout_height="301dp"
+            android:contentDescription="Gambar Anatomi Jamur"
+            android:scaleType="centerCrop"
+            android:src="@drawable/anatomy" />
+
+        <TextView
+            android:id="@+id/text_anatomiJamur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Jamur memiliki banyak bagian, setiap bagian dari jamur memiliki ciri tertentu yang dapat menjadi pentunjuk apakah jamur itu beracun apa tidak. Aplikasi ini mendeteksi apakah jamur beracun atau tidak berdasarkan hasil klasifikasi menggunakan decision tree dan hasilnya adalah bagian-bagian berikutlah yang sangat memperngaruhi:"
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:justificationMode="inter_word"
+            android:textAlignment="viewStart" />
+
+
+        <ImageView
+            android:id="@+id/image_gills"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:contentDescription="Gambar Lamela Jamur"
+            android:scaleType="centerCrop"
+            android:src="@drawable/gills" />
+
+        <TextView
+            android:id="@+id/text_gills"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Gills / lamela adalah bagian dari jamur yang menghasilkan dan menyebaskan spora yang berbentuk seperti lembaran dan berada di bawah tudung jamur."
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:justificationMode="inter_word"
+            android:textAlignment="viewStart" />
+
+
+        <ImageView
+            android:id="@+id/image_bruises"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/bruises"
+            android:contentDescription="Gambar Memar Jamur"
+            android:scaleType="centerCrop" />
+
+        <TextView
+            android:id="@+id/text_bruises"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Bruises / memar pada jamur ditandai dengan adanya bagian yang lebih gelap pada jamur seperti memar pada kulit manusia. "
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:justificationMode="inter_word"
+            android:textAlignment="viewStart" />
+
+
+        <ImageView
+            android:id="@+id/image_ringType"
+            android:layout_width="389dp"
+            android:layout_height="104dp"
+            android:contentDescription="Gambar Ring Jamur"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ring" />
+
+        <TextView
+            android:id="@+id/text_ringType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Ring / cincin pada jamur merupakan bagian yang menutupi dan melindungi insang saat berbuah. Ada banyak tipe cincin pada jamur mulai dari pendant hingga ada yang tidak mempunyai cincin."
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:justificationMode="inter_word"
+            android:textAlignment="viewStart" />
+
+        <ImageView
+            android:id="@+id/image_stalkRoot"
+            android:layout_width="match_parent"
+            android:layout_height="133dp"
+            android:contentDescription="Gambar Mycelium"
+            android:scaleType="centerCrop"
+            android:src="@drawable/stalk" />
+
+        <TextView
+            android:id="@+id/text_stalkRoot"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Sama halnya dengan cincin jamur, stalk root / akar dari stipe / batang memiliki banyak jenis seperti pada gambar di atas."
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:justificationMode="inter_word"
+            android:textAlignment="viewStart" />
+    </LinearLayout>
+</ScrollView>

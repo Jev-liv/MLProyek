@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/Extremered"
+    tools:context=".Beracun">
+
+    <!-- Title Text -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="JAMUR BERACUN!!"
+        android:textSize="28sp"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingBottom="16dp" />
+
+    <!-- Image with padding left and right -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="beracun"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/beracun" />
+
+    <!-- Description Text -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Jangan makan jamur jenis ini. Makan jamur beracun dapat menyebabkan mual, muntah, sakit perut, diare, bahkan dalam kasus tertentu dapat berujung pada kerusakan hati atau kematian. Segera konsultasikan ke dokter jika Anda termakan jamur beracun."
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:lineSpacingExtra="4dp"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+</LinearLayout>

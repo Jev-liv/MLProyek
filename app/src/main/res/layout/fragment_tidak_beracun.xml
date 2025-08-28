@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/Darkolive"
+    tools:context=".TidakBeracun">
+
+    <!-- Title Text -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="JAMUR TIDAK BERACUN"
+        android:textSize="28sp"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingBottom="16dp" />
+
+    <!-- Image with padding left and right -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="320dp"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="beracun"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/tidakberacun" />
+
+    <!-- Description Text -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Jamur ini tidak beracun dan aman untuk dikonsumsi. Makan jamur yang tidak beracun dapat memberikan banyak manfaat kesehatan seperti meningkatkan sistem kekebalan tubuh dan memberikan asupan gizi yang baik."
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:lineSpacingExtra="4dp"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+
+</LinearLayout>

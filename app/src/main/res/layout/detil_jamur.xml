@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:weightSum="100"
+    android:background="@color/Darkolive">
+
+    <!-- Nama Jamur -->
+    <TextView
+        android:id="@+id/namaJamur"
+        android:layout_marginTop="20dp"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"/>
+
+    <!-- Gambar Jamur -->
+    <ImageView
+        android:id="@+id/gambarJamur"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="70"
+        android:layout_margin="16dp"
+        android:scaleType="centerCrop"
+        app:srcCompat="@drawable/ic_launcher_background"
+    android:layout_marginTop="10dp" />
+
+    <!-- Deskripsi Jamur -->
+    <TextView
+        android:id="@+id/deskripsiJamur"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:textSize="16sp"
+        android:justificationMode="inter_word"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp"/>
+
+    <!-- Tombol Kembali -->
+    <Button
+        android:id="@+id/btnKembali"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/Extremered"
+        android:text="Kembali"
+        android:textColor="@color/Darkolive"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+</LinearLayout>
